@@ -1,0 +1,16 @@
+<svg viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder for photograph">
+  <defs>
+    <pattern id="gridPhoto" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#E7E3D8" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="480" fill="#F1EEE7"/>
+  <rect width="640" height="480" fill="url(#gridPhoto)"/>
+  <g transform="translate(268,180)" stroke="#AFA893" stroke-width="2" fill="none">
+    <rect x="0" y="0" width="104" height="80" rx="2"/>
+    <circle cx="26" cy="26" r="10"/>
+    <path d="M0 64l32-28 24 20 20-16 28 24" />
+  </g>
+  <text x="320" y="304" text-anchor="middle" fill="#96682B" font-family="'Courier New', monospace" font-size="13" letter-spacing="2" font-weight="600">PHOTOGRAPH</text>
+  <text x="320" y="326" text-anchor="middle" fill="#8A8371" font-family="'Courier New', monospace" font-size="11">replace with your image</text>
+</svg>

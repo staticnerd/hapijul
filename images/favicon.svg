@@ -1,0 +1,5 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="HR monogram">
+  <rect width="64" height="64" fill="#10141C"/>
+  <rect x="8" y="8" width="48" height="48" fill="none" stroke="#96682B" stroke-width="2"/>
+  <text x="32" y="40" text-anchor="middle" fill="#FAFAF8" font-family="'Space Grotesk', Arial, sans-serif" font-weight="700" font-size="22" letter-spacing="0.5">HR</text>
+</svg>

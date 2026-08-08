@@ -1,0 +1,17 @@
+<svg viewBox="0 0 480 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder for profile photograph">
+  <defs>
+    <pattern id="gridProfile" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#242D40" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="480" height="600" fill="#1B2334"/>
+  <rect width="480" height="600" fill="url(#gridProfile)"/>
+  <circle cx="240" cy="228" r="58" fill="none" stroke="#54607A" stroke-width="2"/>
+  <path d="M126 452c0-88 51-132 114-132s114 44 114 132" fill="none" stroke="#54607A" stroke-width="2"/>
+  <g>
+    <path d="M210 468h60" stroke="#96682B" stroke-width="2"/>
+    <path d="M210 468l0 -8M270 468l0 -8" stroke="#96682B" stroke-width="2"/>
+  </g>
+  <text x="240" y="512" text-anchor="middle" fill="#C99A50" font-family="'Courier New', monospace" font-size="14" letter-spacing="2" font-weight="600">PROFESSIONAL PHOTO</text>
+  <text x="240" y="536" text-anchor="middle" fill="#8A93A6" font-family="'Courier New', monospace" font-size="12">replace images/profile.jpg</text>
+</svg>
