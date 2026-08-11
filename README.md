@@ -1,4 +1,4 @@
-# Hapijul Rahaman — Personal Website
+# Md Hapijul Rahaman — Personal Website
 
 A premium personal-brand website: portfolio, professional profile, services, and blog.
 Plain HTML/CSS/JS — no build tools, no frameworks. Any web host works.
